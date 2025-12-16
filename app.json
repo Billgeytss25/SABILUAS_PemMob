@@ -24,6 +24,20 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Izinkan EcoScan AI mengakses kamera untuk memindai sampah."
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Izinkan EcoScan AI mengakses lokasi untuk menandai tempat sampah ditemukan."
+        }
+      ]
+    ]
   }
 }
